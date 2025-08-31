@@ -1,0 +1,9 @@
+PyQt5>=5.15.7
+torch
+torchvision
+Pillow
+numpy
+scikit-learn
+matplotlib
+tqdm
+opencv-python
